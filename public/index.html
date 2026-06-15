@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeuralEdge AI — Your Done-For-You Marketing & AI Department</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0A1628',
+              light: '#132845',
+              dark: '#050B14'
+            },
+            electric: {
+              DEFAULT: '#2563EB',
+              light: '#3B82F6',
+              dark: '#1D4ED8'
+            },
+            coral: {
+              DEFAULT: '#F05252',
+              light: '#F87171',
+              dark: '#DE3434'
+            },
+            softgrey: '#F1F5F9'
+          },
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .custom-gradient-bg {
+      background: radial-gradient(circle at 10% 20%, rgba(37, 99, 235, 0.08) 0%, transparent 40%),
+                  radial-gradient(circle at 90% 80%, rgba(240, 82, 82, 0.05) 0%, transparent 40%),
+                  #0A1628;
+    }
+  </style>
+</head>
+<body class="bg-[#F8FAFC] text-slate-800 antialiased min-h-screen flex flex-col">
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-100 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <img src="neuraledge-icon.png" alt="NeuralEdge AI Icon" class="h-10 w-10 object-contain">
+        <span class="text-xl font-black text-navy tracking-tight">NeuralEdge <span class="text-electric">AI</span></span>
+      </div>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+        <a href="#services" class="hover:text-electric transition-colors">Services</a>
+        <a href="#different" class="hover:text-electric transition-colors">Why Us</a>
+        <a href="#pricing" class="hover:text-electric transition-colors">Pricing</a>
+        <a href="#process" class="hover:text-electric transition-colors">Process</a>
+        <a href="#chatbot" class="hover:text-electric transition-colors">Interactive Demo</a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <a href="#contact" class="bg-electric hover:bg-electric-dark text-white px-5 py-2.5 rounded-full text-sm font-bold shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-grow">
+    
+    <!-- HERO SECTION -->
+    <section class="relative custom-gradient-bg text-white py-20 lg:py-32 overflow-hidden">
+      <div class="absolute inset-0 bg-[url('https://play.tailwindcss.com/img/beams.png')] bg-center [mask-image:linear-gradient(180deg,white,transparent)] opacity-20 pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1 bg-white/10 border border-white/20 rounded-full text-xs font-semibold uppercase tracking-wider text-electric-light">
+              <span class="w-2 h-2 rounded-full bg-electric-light animate-pulse"></span>
+              Done-For-You Marketing & AI Department
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-none">
+              We handle your <br class="hidden sm:inline">
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-sky-300 to-indigo-400">entire digital presence</span> <br>
+              for one flat monthly fee.
+            </h1>
+            <p class="text-lg sm:text-xl text-slate-300 max-w-2xl font-light leading-relaxed">
+              Social media, email, content creation, and custom AI chatbots — we design, build, manage, and optimise everything. Zero learning curve, zero DIY.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-4">
+              <a href="#contact" class="bg-coral hover:bg-coral-dark text-white px-8 py-4 rounded-full font-bold shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200">Book Free Strategy Session →</a>
+              <a href="#services" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white px-6 py-4 rounded-full font-semibold transition-all duration-200">Explore Services</a>
+            </div>
+            <!-- Quick Stats -->
+            <div class="grid grid-cols-3 gap-6 pt-10 border-t border-white/10 max-w-xl">
+              <div>
+                <p class="text-2xl sm:text-3xl font-black">£1,000</p>
+                <p class="text-xs sm:text-sm text-slate-400">Flat Monthly Retainer</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-black">24h</p>
+                <p class="text-xs sm:text-sm text-slate-400">Average Turnaround</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-black">100%</p>
+                <p class="text-xs sm:text-sm text-slate-400">Done-For-You Autopilot</p>
+              </div>
+            </div>
+          </div>
+          <!-- Right side visual: Interactive Chatbot teaser -->
+          <div class="lg:col-span-5 relative">
+            <div class="absolute -inset-1 rounded-2xl bg-gradient-to-r from-electric to-coral opacity-30 blur-xl"></div>
+            <div class="relative bg-navy-light/90 border border-white/10 rounded-2xl p-6 shadow-2xl">
+              <div class="flex items-center justify-between pb-4 border-b border-white/10">
+                <div class="flex items-center gap-3">
+                  <span class="w-3 h-3 rounded-full bg-emerald-500 animate-pulse"></span>
+                  <div>
+                    <h4 class="font-bold text-sm text-white">NeuralEdge Assistant</h4>
+                    <p class="text-2xs text-slate-400 text-xs">Simulated Client Chatbot</p>
+                  </div>
+                </div>
+                <span class="text-xs bg-white/10 px-2 py-1 rounded text-slate-300">Live Simulation</span>
+              </div>
+              <div class="space-y-4 py-4 min-h-[180px] flex flex-col justify-end text-xs sm:text-sm">
+                <div class="bg-white/10 text-slate-200 rounded-lg p-3 self-start max-w-[85%]">
+                  Hello! 👋 I'm your virtual guide. Did you know our clients get a custom 24/7 AI chatbot tailored to their own website? Try talking to me below!
+                </div>
+                <div class="bg-electric text-white rounded-lg p-3 self-end max-w-[85%]">
+                  What makes NeuralEdge different?
+                </div>
+                <div class="bg-white/10 text-slate-200 rounded-lg p-3 self-start max-w-[85%]">
+                  We are a done-for-you department! One flat fee, unlimited requests, and standard 24h turnaround. No freelancers, no junior staff to manage.
+                </div>
+              </div>
+              <div class="pt-4 border-t border-white/10 flex gap-2">
+                <a href="#chatbot" class="w-full text-center bg-white/10 hover:bg-white/20 text-white font-semibold py-2.5 rounded-lg transition-colors text-sm">Test-Drive the Live Chatbot Below</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST BRAND BAR -->
+    <section class="bg-white py-12 border-b border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+        <p class="text-xs font-bold uppercase tracking-widest text-slate-400">Specially built for local high street & service businesses across the UK</p>
+        <div class="flex flex-wrap justify-center items-center gap-x-12 gap-y-6 text-sm font-semibold text-slate-500">
+          <span class="flex items-center gap-1.5">🏠 Estate Agents</span>
+          <span class="flex items-center gap-1.5">🦷 Dental Clinics</span>
+          <span class="flex items-center gap-1.5">🩺 Veterinary Practices</span>
+          <span class="flex items-center gap-1.5">🔧 Tradespeople & Contractors</span>
+          <span class="flex items-center gap-1.5">☕ Boutique Cafés & Shops</span>
+          <span class="flex items-center gap-1.5">💼 Professional Services</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SERVICE EXPLORER SECTION -->
+    <section id="services" class="py-20 lg:py-28 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center space-y-4 max-w-3xl mx-auto mb-16">
+          <h2 class="text-3xl sm:text-4xl font-black text-navy tracking-tight">Everything your business needs to show up, engage, and grow online.</h2>
+          <p class="text-lg text-slate-600">No hiring. No learning curve. No juggling freelancers. NeuralEdge AI acts as your dedicated digital team so you get your time back and bookings on autopilot.</p>
+        </div>
+
+        <!-- Interactive Service Tabs -->
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-4 space-y-2">
+            <button onclick="switchService('social')" id="btn-social" class="service-tab-btn active w-full text-left p-5 rounded-2xl flex items-center gap-4 transition-all duration-200 border-2 bg-white border-slate-100 shadow-sm hover:shadow-md hover:border-slate-200">
+              <span class="text-2xl p-2 bg-blue-50 text-blue-600 rounded-lg group-hover:bg-blue-100 transition-colors">📱</span>
+              <div>
+                <h4 class="font-bold text-navy text-base">Social Media Management</h4>
+                <p class="text-xs text-slate-500 mt-1">Setup, copy, graphics & auto-scheduling</p>
+              </div>
+            </button>
+            <button onclick="switchService('content')" id="btn-content" class="service-tab-btn w-full text-left p-5 rounded-2xl flex items-center gap-4 transition-all duration-200 border-2 bg-transparent border-transparent hover:bg-white hover:border-slate-100">
+              <span class="text-2xl p-2 bg-amber-50 text-amber-600 rounded-lg">✍️</span>
+              <div>
+                <h4 class="font-bold text-navy text-base">Content Creation</h4>
+                <p class="text-xs text-slate-500 mt-1">Blogs, local SEO & customer newsletters</p>
+              </div>
+            </button>
+            <button onclick="switchService('ai')" id="btn-ai" class="service-tab-btn w-full text-left p-5 rounded-2xl flex items-center gap-4 transition-all duration-200 border-2 bg-transparent border-transparent hover:bg-white hover:border-slate-100">
+              <span class="text-2xl p-2 bg-purple-50 text-purple-600 rounded-lg">🤖</span>
+              <div>
+                <h4 class="font-bold text-navy text-base">Custom AI Chatbot</h4>
+                <p class="text-xs text-slate-500 mt-1">24/7 website customer support & leads</p>
+              </div>
+            </button>
+            <button onclick="switchService('email')" id="btn-email" class="service-tab-btn w-full text-left p-5 rounded-2xl flex items-center gap-4 transition-all duration-200 border-2 bg-transparent border-transparent hover:bg-white hover:border-slate-100">
+              <span class="text-2xl p-2 bg-rose-50 text-rose-600 rounded-lg">📧</span>
+              <div>
+                <h4 class="font-bold text-navy text-base">Email Campaign Marketing</h4>
+                <p class="text-xs text-slate-500 mt-1">Automated welcome flows & monthly promos</p>
+              </div>
+            </button>
+          </div>
+
+          <!-- Service Display Card -->
+          <div class="lg:col-span-8 bg-white border border-slate-100 rounded-3xl p-8 lg:p-12 shadow-xl relative overflow-hidden min-h-[460px]">
+            <div id="service-display-social" class="service-content space-y-6">
+              <span class="text-xs font-bold text-electric bg-electric/10 px-3 py-1 rounded-full uppercase tracking-wider">Social Media Management — Retainer Included</span>
+              <h3 class="text-2xl lg:text-3xl font-black text-navy leading-tight">Consistent high-quality social posts, without the daily effort.</h3>
+              <p class="text-slate-600 text-base leading-relaxed">
+                We handle your entire social media lifecycle: planning, writing, graphic design, and automated scheduling across platforms (Facebook, Instagram, LinkedIn, etc.).
+              </p>
+              <ul class="grid sm:grid-cols-2 gap-4 text-sm font-semibold text-slate-700">
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> 8–10 premium custom posts/month</li>
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> Professional customized graphics</li>
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> Community response & active outreach</li>
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> Professional bios & profile optimisation</li>
+              </ul>
+              <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 flex items-center gap-4 mt-6">
+                <span class="text-3xl">💡</span>
+                <p class="text-sm text-slate-600 font-medium">Never worry about "what to post today" again. Your business stays consistently active, credible, and top-of-mind for prospective local customers.</p>
+              </div>
+            </div>
+
+            <div id="service-display-content" class="service-content hidden space-y-6">
+              <span class="text-xs font-bold text-amber-600 bg-amber-50 px-3 py-1 rounded-full uppercase tracking-wider">Content Creation — Retainer Included</span>
+              <h3 class="text-2xl lg:text-3xl font-black text-navy leading-tight">Locally relevant content optimized to convert.</h3>
+              <p class="text-slate-600 text-base leading-relaxed">
+                We write premium content that positions you as the ultimate authority in your local community. From blog articles that boost your SEO to promotional scripts, everything matches your brand guidelines.
+              </p>
+              <ul class="grid sm:grid-cols-2 gap-4 text-sm font-semibold text-slate-700">
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> SEO-optimized local blog articles</li>
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> Informative customer educational guides</li>
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> Copywriting tailored to your brand voice</li>
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> Ad-hoc branding templates as needed</li>
+              </ul>
+              <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 flex items-center gap-4 mt-6">
+                <span class="text-3xl">💡</span>
+                <p class="text-sm text-slate-600 font-medium">We study your business, your locale, and your competitors. You review the monthly plan, give the thumbs up, and we execute. Total peace of mind.</p>
+              </div>
+            </div>
+
+            <div id="service-display-ai" class="service-content hidden space-y-6">
+              <span class="text-xs font-bold text-purple-600 bg-purple-50 px-3 py-1 rounded-full uppercase tracking-wider">Custom AI Chatbot — Retainer Included</span>
+              <h3 class="text-2xl lg:text-3xl font-black text-navy leading-tight">Your smart assistant that works 24/7.</h3>
+              <p class="text-slate-600 text-base leading-relaxed">
+                We design, train, host, and embed a customized AI chatbot for your website. It is trained specifically on your pricing plans, booking hours, service list, and general business FAQs.
+              </p>
+              <ul class="grid sm:grid-cols-2 gap-4 text-sm font-semibold text-slate-700">
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> Instant 24/7 customer query responses</li>
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> Smarter lead capture & booking prompts</li>
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> Daily learning and tone optimization</li>
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> Zero maintenance or coding required</li>
+              </ul>
+              <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 flex items-center gap-4 mt-6">
+                <span class="text-3xl">💡</span>
+                <p class="text-sm text-slate-600 font-medium">Never miss an enquiry because it's after hours or your team is busy. The AI books clients, saves contacts, and works tirelessly behind the scenes.</p>
+              </div>
+            </div>
+
+            <div id="service-display-email" class="service-content hidden space-y-6">
+              <span class="text-xs font-bold text-rose-600 bg-rose-50 px-3 py-1 rounded-full uppercase tracking-wider">Email Campaigns — Retainer Included</span>
+              <h3 class="text-2xl lg:text-3xl font-black text-navy leading-tight">Turn one-time contacts into lifelong fans.</h3>
+              <p class="text-slate-600 text-base leading-relaxed">
+                We handle the technical setup, design, and content for automated marketing emails. From welcoming new leads to sending out high-impact monthly promotional campaigns, we write sequences that book calls.
+              </p>
+              <ul class="grid sm:grid-cols-2 gap-4 text-sm font-semibold text-slate-700">
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> Automated client onboarding sequence</li>
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> Engaging monthly email newsletters</li>
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> Interactive promotional campaigns</li>
+                <li class="flex items-center gap-2"><span class="text-electric">✓</span> List building and segmentation advice</li>
+              </ul>
+              <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 flex items-center gap-4 mt-6">
+                <span class="text-3xl">💡</span>
+                <p class="text-sm text-slate-600 font-medium">Email is still the highest-ROI marketing channel in the world. We write emails that feel personal, build trust, and keep your business booked solid.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT MAKES US DIFFERENT -->
+    <section id="different" class="py-20 lg:py-28 bg-white border-b border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center space-y-4 max-w-3xl mx-auto mb-16">
+          <h2 class="text-3xl sm:text-4xl font-black text-navy tracking-tight">How we compare to traditional agencies.</h2>
+          <p class="text-lg text-slate-600">A done-for-you digital department at less than the cost of one junior hire, built specifically to grow local businesses.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Diff 1 -->
+          <div class="p-8 rounded-3xl border border-slate-100 bg-[#F8FAFC] space-y-4">
+            <span class="text-4xl">🎯</span>
+            <h4 class="text-lg font-bold text-navy">One team, one flat fee</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">No hiring. No onboarding. No payroll tax. We behave like an internal department for a flat £1,000/mo retainer. Scale up your marketing on complete autopilot.</p>
+          </div>
+          <!-- Diff 2 -->
+          <div class="p-8 rounded-3xl border border-slate-100 bg-[#F8FAFC] space-y-4">
+            <span class="text-4xl">⚡</span>
+            <h4 class="text-lg font-bold text-navy">24-hour response average</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">Need a blog post adjusted? A newsletter drafted? A chatbot reply modified? Send a request and we'll deliver it within 24 hours on average. No agency delays.</p>
+          </div>
+          <!-- Diff 3 -->
+          <div class="p-8 rounded-3xl border border-slate-100 bg-[#F8FAFC] space-y-4">
+            <span class="text-4xl">🤝</span>
+            <h4 class="text-lg font-bold text-navy">No lock-ins. You keep all assets</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">Every graphic, email template, article, and your trained website AI chatbot are 100% owned by you from day one. Cancel your monthly retainer anytime.</p>
+          </div>
+          <!-- Diff 4 -->
+          <div class="p-8 rounded-3xl border border-slate-100 bg-[#F8FAFC] space-y-4">
+            <span class="text-4xl">🇬🇧</span>
+            <h4 class="text-lg font-bold text-navy">Built for UK high streets</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">We understand UK small business challenges. We design custom campaigns tailored to your specific town, community, and service profile—no robotic templates.</p>
+          </div>
+          <!-- Diff 5 -->
+          <div class="p-8 rounded-3xl border border-slate-100 bg-[#F8FAFC] space-y-4">
+            <span class="text-4xl">📊</span>
+            <h4 class="text-lg font-bold text-navy">Simple, transparent reports</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">We hate massive, confusing corporate spreadsheets. Each month, we send a simple performance highlight email detailing what's improved and what's coming next.</p>
+          </div>
+          <!-- Diff 6 -->
+          <div class="p-8 rounded-3xl border border-slate-100 bg-[#F8FAFC] space-y-4">
+            <span class="text-4xl">🧠</span>
+            <h4 class="text-lg font-bold text-navy">Custom trained AI technology</h4>
+            <p class="text-slate-600 text-sm leading-relaxed">Your custom chatbot learns your exact pricing, service details, hours, and tone. It acts as an incredibly reliable customer assistant that converts visitors into leads 24/7.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE INTERACTIVE CHATBOT SIMULATION -->
+    <section id="chatbot" class="py-20 lg:py-28 bg-slate-900 text-white relative overflow-hidden">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(37,99,235,0.15),transparent_50%)]"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-5 space-y-6">
+            <span class="text-xs font-bold text-electric bg-electric/20 border border-electric/30 px-3 py-1 rounded-full uppercase tracking-wider">Try It Out</span>
+            <h2 class="text-3xl sm:text-4xl font-black tracking-tight leading-none">Test-drive a custom website AI assistant.</h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              This interactive widget simulates the smart customer support bots we set up and train for local business websites. Try asking it questions about our retainer or setup to see how fluid the response is!
+            </p>
+            <div class="space-y-4">
+              <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Suggested questions:</p>
+              <div class="flex flex-wrap gap-2">
+                <button onclick="askChatbot('How much does it cost?')" class="text-xs bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/20 text-slate-200 px-3 py-2 rounded-full transition-colors">How much does it cost?</button>
+                <button onclick="askChatbot('What services are included?')" class="text-xs bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/20 text-slate-200 px-3 py-2 rounded-full transition-colors">What is included?</button>
+                <button onclick="askChatbot('Is there a contract?')" class="text-xs bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/20 text-slate-200 px-3 py-2 rounded-full transition-colors">Is there a contract?</button>
+                <button onclick="askChatbot('How do we get started?')" class="text-xs bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/20 text-slate-200 px-3 py-2 rounded-full transition-colors">How do we get started?</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chat widget panel -->
+          <div class="lg:col-span-7">
+            <div class="bg-navy border border-white/10 rounded-2xl shadow-2xl flex flex-col h-[500px]">
+              <!-- Chat Header -->
+              <div class="p-4 border-b border-white/10 bg-navy-light rounded-t-2xl flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                  <div>
+                    <h4 class="font-bold text-sm text-white">NeuralBot Assistant</h4>
+                    <p class="text-3xs text-slate-400 text-xs">Simulating website deployment</p>
+                  </div>
+                </div>
+                <button onclick="resetChat()" class="text-xs text-slate-400 hover:text-white transition-colors">Clear Chat</button>
+              </div>
+
+              <!-- Message Window -->
+              <div id="chat-messages" class="flex-grow p-4 space-y-4 overflow-y-auto text-sm">
+                <!-- Welcome -->
+                <div class="flex gap-2 items-start max-w-[85%]">
+                  <span class="p-1.5 bg-electric text-white rounded-lg text-xs font-bold leading-none">AI</span>
+                  <div class="bg-white/10 text-slate-200 rounded-lg p-3">
+                    Hello! I'm NeuralBot 🤖. I'm trained specifically on how NeuralEdge AI operates. How can I help you today?
+                  </div>
+                </div>
+              </div>
+
+              <!-- Chat Input Form -->
+              <form id="chat-form" onsubmit="handleChatSubmit(event)" class="p-4 border-t border-white/10 bg-navy-light rounded-b-2xl flex gap-2">
+                <input id="chat-input" type="text" placeholder="Type a question about our pricing, services, or setup..." class="flex-grow bg-white/5 border border-white/10 focus:border-electric focus:ring-1 focus:ring-electric rounded-lg px-4 py-2.5 text-sm outline-none text-white transition-all">
+                <button type="submit" class="bg-electric hover:bg-electric-dark text-white px-5 py-2.5 rounded-lg text-sm font-semibold transition-colors">Send</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="py-20 lg:py-28 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center space-y-4 max-w-3xl mx-auto mb-16">
+          <span class="text-xs font-bold text-electric bg-electric/10 px-3 py-1 rounded-full uppercase tracking-wider">Predictable Retainer Model</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-navy tracking-tight">Predictable flat pricing. Cancel anytime.</h2>
+          <p class="text-lg text-slate-600">No hidden campaign commissions. No agency markups. Simply one predictable flat monthly fee.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-stretch max-w-5xl mx-auto">
+          <!-- Flat Retainer Card -->
+          <div class="lg:col-span-7 bg-white border border-slate-200 rounded-3xl p-8 lg:p-12 shadow-lg flex flex-col justify-between relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-coral text-white text-xs font-bold uppercase tracking-wider py-1.5 px-6 rounded-bl-2xl">
+              Retainer Plan
+            </div>
+            <div class="space-y-6">
+              <div>
+                <h3 class="text-2xl font-black text-navy">All-In-One Retention</h3>
+                <p class="text-slate-500 text-sm mt-1">Full service, unlimited requests, dedicated team</p>
+              </div>
+              <div class="flex items-baseline gap-1">
+                <span class="text-3xl font-bold text-slate-400">£</span>
+                <span class="text-6xl font-black tracking-tight text-navy">1,000</span>
+                <span class="text-slate-500 text-lg">/month</span>
+              </div>
+              <ul class="space-y-3.5 text-sm font-semibold text-slate-700 pt-6 border-t border-slate-100">
+                <li class="flex items-center gap-2.5"><span class="text-emerald-500">✓</span> 8–10 premium social posts/month</li>
+                <li class="flex items-center gap-2.5"><span class="text-emerald-500">✓</span> 2 branded automated marketing campaigns/month</li>
+                <li class="flex items-center gap-2.5"><span class="text-emerald-500">✓</span> Full custom website AI chatbot hosting & support</li>
+                <li class="flex items-center gap-2.5"><span class="text-emerald-500">✓</span> On-brand custom graphic templates & copywriting</li>
+                <li class="flex items-center gap-2.5"><span class="text-emerald-500">✓</span> 24-hour request turnaround (no agency queues)</li>
+                <li class="flex items-center gap-2.5"><span class="text-emerald-500">✓</span> Dedicated account manager & monthly simple reports</li>
+              </ul>
+            </div>
+            <div class="pt-8">
+              <a href="#contact" class="block w-full text-center bg-electric hover:bg-electric-dark text-white font-bold py-4 rounded-xl shadow-md transition-all">Get Started Today</a>
+            </div>
+          </div>
+
+          <!-- Onboarding / Setup Card -->
+          <div class="lg:col-span-5 bg-navy text-white rounded-3xl p-8 lg:p-12 shadow-lg flex flex-col justify-between relative overflow-hidden">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(240,82,82,0.1),transparent_50%)]"></div>
+            <div class="space-y-6 relative z-10">
+              <div>
+                <h3 class="text-2xl font-black">One-Time Onboarding</h3>
+                <p class="text-slate-400 text-sm mt-1">Account setup, asset templates, initial AI training</p>
+              </div>
+              <div class="flex items-baseline gap-1">
+                <span class="text-2xl font-bold text-electric-light">£</span>
+                <span class="text-5xl font-black tracking-tight">500</span>
+                <span class="text-slate-400 text-sm ml-1">one-time setup</span>
+              </div>
+              <p class="text-slate-300 text-sm leading-relaxed pt-4 border-t border-white/10">
+                This setup fee covers the creation of your branding templates, setting up your email/social accounts correctly, initial keyword research, and the training of your custom AI chatbot.
+              </p>
+              <ul class="space-y-3.5 text-xs sm:text-sm text-slate-300">
+                <li class="flex items-center gap-2.5"><span class="text-electric-light">✓</span> Full brand guidelines & asset creation</li>
+                <li class="flex items-center gap-2.5"><span class="text-electric-light">✓</span> Social profiles setup & optimization</li>
+                <li class="flex items-center gap-2.5"><span class="text-electric-light">✓</span> Initial 24/7 custom AI training cycle</li>
+                <li class="flex items-center gap-2.5"><span class="text-electric-light">✓</span> Full ownership of all configured templates</li>
+              </ul>
+            </div>
+            <div class="pt-8 relative z-10">
+              <p class="text-2xs text-slate-400 text-xs text-center font-medium">No contract. Stop or pause your flat monthly retainer anytime.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL / CASE STUDY -->
+    <section class="py-20 lg:py-28 bg-white border-y border-slate-100">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="relative bg-slate-50 border-l-4 border-electric rounded-r-3xl p-8 sm:p-12 shadow-md">
+          <span class="text-6xl text-electric/15 font-serif absolute -top-4 left-6 pointer-events-none">“</span>
+          <div class="space-y-6 relative z-10">
+            <p class="text-lg sm:text-xl text-slate-700 italic leading-relaxed font-light">
+              We were spending over £2,000+ a month on freelancers and still doing half the copywriting and management ourselves. NeuralEdge AI took the entire digital presence off our plates for half the cost—and the quality is actually higher because they know our brand inside out.
+            </p>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-gradient-to-r from-electric to-indigo-500 flex items-center justify-center text-white font-black text-lg">
+                S
+              </div>
+              <div>
+                <h5 class="font-bold text-navy text-sm sm:text-base">Sarah Mitchell</h5>
+                <p class="text-xs sm:text-sm text-slate-500">Owner, Mitchell & Co. Estate Agents, Bath</p>
+                <div class="text-yellow-500 text-xs sm:text-sm mt-1">★★★★★ Client Review</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP TIMELINE -->
+    <section id="process" class="py-20 lg:py-28 bg-[#F8FAFC]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center space-y-4 max-w-3xl mx-auto mb-16">
+          <span class="text-xs font-bold text-electric bg-electric/10 px-3 py-1 rounded-full uppercase tracking-wider">Straightforward Onboarding</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-navy tracking-tight">Simple onboarding. Zero technical hassle.</h2>
+          <p class="text-lg text-slate-600">How we launch your marketing calendar and 24/7 AI chatbot in less than a week.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+          <!-- Step 1 -->
+          <div class="bg-white border border-slate-150 rounded-2xl p-6 shadow-sm space-y-4 relative">
+            <div class="w-10 h-10 rounded-full bg-navy text-white font-bold flex items-center justify-center">1</div>
+            <h4 class="font-bold text-navy text-base">Free Discovery Call</h4>
+            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+              We jump on a brief 30-minute call to learn about your business, local services, target customers, and biggest hurdles. No commitment.
+            </p>
+          </div>
+          <!-- Step 2 -->
+          <div class="bg-white border border-slate-150 rounded-2xl p-6 shadow-sm space-y-4 relative">
+            <div class="w-10 h-10 rounded-full bg-electric text-white font-bold flex items-center justify-center">2</div>
+            <h4 class="font-bold text-navy text-base">Brand & Account setup</h4>
+            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+              We design your brand guidelines, build social post templates, optimize your bios, and configure the custom AI chatbot database in 5–7 days.
+            </p>
+          </div>
+          <!-- Step 3 -->
+          <div class="bg-white border border-slate-150 rounded-2xl p-6 shadow-sm space-y-4 relative">
+            <div class="w-10 h-10 rounded-full bg-coral text-white font-bold flex items-center justify-center">3</div>
+            <h4 class="font-bold text-navy text-base">Content & Chatbot Live</h4>
+            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+              Your first month of consistent scheduled content launches. Your custom 24/7 customer chatbot goes live on your high street website.
+            </p>
+          </div>
+          <!-- Step 4 -->
+          <div class="bg-white border border-slate-150 rounded-2xl p-6 shadow-sm space-y-4 relative">
+            <div class="w-10 h-10 rounded-full bg-emerald-500 text-white font-bold flex items-center justify-center">4</div>
+            <h4 class="font-bold text-navy text-base">Ongoing Autopilot</h4>
+            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+              We manage every digital request month-to-month. You review weekly plans, request updates via email, and watch the inbound leads grow.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEAD CAPTURE FORM SECTION -->
+    <section id="contact" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-navy rounded-3xl p-8 sm:p-12 text-white shadow-2xl relative overflow-hidden">
+          <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(37,99,235,0.15),transparent_50%)]"></div>
+          
+          <div class="relative z-10 max-w-2xl mx-auto space-y-8">
+            <div class="text-center space-y-3">
+              <span class="text-xs font-bold text-electric-light uppercase tracking-widest">Get Started</span>
+              <h2 class="text-3xl sm:text-4xl font-black">Book your discovery call</h2>
+              <p class="text-slate-300 text-xs sm:text-sm">Submit your details below. Our team will reach out within 24 hours to schedule your strategy session.</p>
+            </div>
+
+            <!-- Lead Capture Form -->
+            <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-5 text-sm">
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div class="space-y-1.5">
+                  <label for="name" class="font-semibold text-slate-300 text-xs">Full Name <span class="text-coral-light">*</span></label>
+                  <input id="name" type="text" required class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 outline-none focus:border-electric focus:ring-1 focus:ring-electric transition-all text-white">
+                </div>
+                <div class="space-y-1.5">
+                  <label for="business_name" class="font-semibold text-slate-300 text-xs">Business Name <span class="text-coral-light">*</span></label>
+                  <input id="business_name" type="text" required class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 outline-none focus:border-electric focus:ring-1 focus:ring-electric transition-all text-white">
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div class="space-y-1.5">
+                  <label for="business_type" class="font-semibold text-slate-300 text-xs">Business Type</label>
+                  <select id="business_type" class="w-full bg-navy border border-white/10 rounded-lg px-4 py-3 outline-none focus:border-electric focus:ring-1 focus:ring-electric transition-all text-slate-300">
+                    <option value="">Select a category...</option>
+                    <option value="Estate Agent">Estate Agent</option>
+                    <option value="Dental Practice">Dental Practice</option>
+                    <option value="Veterinary Clinic">Veterinary Clinic</option>
+                    <option value="Tradesperson">Tradesperson / Contractor</option>
+                    <option value="Café / Retail">Café / Local Retail Shop</option>
+                    <option value="Professional B2B">Professional / Medical / Other</option>
+                  </select>
+                </div>
+                <div class="space-y-1.5">
+                  <label for="email" class="font-semibold text-slate-300 text-xs">Email Address <span class="text-coral-light">*</span></label>
+                  <input id="email" type="email" required class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 outline-none focus:border-electric focus:ring-1 focus:ring-electric transition-all text-white">
+                </div>
+              </div>
+
+              <div class="space-y-1.5">
+                <label for="phone" class="font-semibold text-slate-300 text-xs">Phone Number</label>
+                <input id="phone" type="tel" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 outline-none focus:border-electric focus:ring-1 focus:ring-electric transition-all text-white">
+              </div>
+
+              <div class="space-y-1.5">
+                <label for="challenge" class="font-semibold text-slate-300 text-xs">What is your biggest digital / marketing hurdle right now?</label>
+                <textarea id="challenge" rows="3" placeholder="e.g. Consistent social posting, setting up automated customer support, SEO ranking..." class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 outline-none focus:border-electric focus:ring-1 focus:ring-electric transition-all text-white resize-none"></textarea>
+              </div>
+
+              <div class="pt-4">
+                <button type="submit" id="submit-btn" class="w-full bg-coral hover:bg-coral-dark text-white font-bold py-4 rounded-xl shadow-lg transition-all text-base flex justify-center items-center gap-2">
+                  <span>Submit Discovery Request</span>
+                </button>
+              </div>
+            </form>
+
+            <!-- Success / Error Alerts -->
+            <div id="contact-success" class="hidden bg-emerald-500/20 border border-emerald-500/30 text-emerald-200 p-6 rounded-2xl flex items-center gap-4">
+              <span class="text-3xl">✓</span>
+              <div>
+                <h5 class="font-bold text-base text-white">Request successfully received!</h5>
+                <p class="text-xs text-slate-300 mt-1">Thank you. An AI & Marketing consultant from NeuralEdge AI will contact you within 24 hours to secure your strategy call.</p>
+              </div>
+            </div>
+
+            <div id="contact-error" class="hidden bg-coral/20 border border-coral/30 text-coral-light p-6 rounded-2xl">
+              An error occurred. Please double-check your inputs or contact us directly at hello@neuraledge.ai.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy border-t border-white/10 text-slate-400 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8 text-sm">
+        <div class="flex items-center gap-3">
+          <img src="neuraledge-icon.png" alt="NeuralEdge AI Icon" class="h-8 w-8 object-contain">
+          <span class="text-base font-black text-white tracking-tight">NeuralEdge <span class="text-electric-light">AI</span></span>
+        </div>
+        <div class="flex gap-8">
+          <a href="#services" class="hover:text-white transition-colors">Services</a>
+          <a href="#pricing" class="hover:text-white transition-colors">Pricing</a>
+          <a href="#chatbot" class="hover:text-white transition-colors">Demo</a>
+          <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+        </div>
+        <div>
+          &copy; 2026 NeuralEdge AI. All rights reserved. <br>
+          <span class="text-slate-500 text-xs">Your AI & Marketing Department, Done-For-You.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FRONTEND SCRIPT -->
+  <script>
+    // 1. Service explorer switcher
+    function switchService(serviceId) {
+      // Hide all service displays
+      const contents = document.querySelectorAll('.service-content');
+      contents.forEach(c => c.classList.add('hidden'));
+
+      // Remove active classes on all tab buttons
+      const tabBtns = document.querySelectorAll('.service-tab-btn');
+      tabBtns.forEach(btn => {
+        btn.classList.remove('active', 'bg-white', 'border-slate-100', 'shadow-sm', 'hover:shadow-md');
+        btn.classList.add('bg-transparent', 'border-transparent');
+      });
+
+      // Show requested service display
+      document.getElementById(`service-display-${serviceId}`).classList.remove('hidden');
+
+      // Add active state to target tab button
+      const targetBtn = document.getElementById(`btn-${serviceId}`);
+      targetBtn.classList.remove('bg-transparent', 'border-transparent');
+      targetBtn.classList.add('active', 'bg-white', 'border-slate-100', 'shadow-sm', 'hover:shadow-md', 'border-2');
+    }
+
+    // 2. Chatbot simulation logic
+    const chatResponses = {
+      "how much does it cost?": "Our services operate under a flat £1,000/month retainer fee! It covers everything: weekly content, email campaigns, your website custom AI chatbot, and unlimited technical support requests. There is a £500 onboarding fee for the initial setup.",
+      "what is the price?": "Our services operate under a flat £1,000/month retainer fee! It covers everything: weekly content, email campaigns, your website custom AI chatbot, and unlimited technical support requests. There is a £500 onboarding fee for the initial setup.",
+      "price": "Our services operate under a flat £1,000/month retainer fee! It covers everything: weekly content, email campaigns, your website custom AI chatbot, and unlimited technical support requests. There is a £500 onboarding fee for the initial setup.",
+      "cost": "Our services operate under a flat £1,000/month retainer fee! It covers everything: weekly content, email campaigns, your website custom AI chatbot, and unlimited technical support requests. There is a £500 onboarding fee for the initial setup.",
+      "what services are included?": "You get full coverage! We manage twice-weekly social media posts (bios, copy, images), monthly customer newsletters, transactional/promo email automation, a custom 24/7 AI customer bot trained on your services, and ad-hoc website/SEO maintenance tasks.",
+      "what is included?": "You get full coverage! We manage twice-weekly social media posts (bios, copy, images), monthly customer newsletters, transactional/promo email automation, a custom 24/7 AI customer bot trained on your services, and ad-hoc website/SEO maintenance tasks.",
+      "is there a contract?": "No lock-in contracts! Our flat-rate monthly retainer is strictly month-to-month. You can pause or cancel your subscription anytime. There are absolutely zero hidden exit fees.",
+      "contract": "No lock-in contracts! Our flat-rate monthly retainer is strictly month-to-month. You can pause or cancel your subscription anytime. There are absolutely zero hidden exit fees.",
+      "how do we get started?": "Starting is easy! Step 1: Submit your details in the Discovery Form on this page to schedule a 30-min strategy session. Step 2: Once onboarded, we design your guidelines and build out your custom AI chatbot within 5–7 days. Then, we launch!",
+      "get started": "Starting is easy! Step 1: Submit your details in the Discovery Form on this page to schedule a 30-min strategy session. Step 2: Once onboarded, we design your guidelines and build out your custom AI chatbot within 5–7 days. Then, we launch!",
+      "turnaround": "We average a 24-hour delivery window for simple content, graphic, or chatbot requests. For larger initial projects, we'll keep you updated daily on your dedicated roadmap.",
+      "turnaround time": "We average a 24-hour delivery window for simple content, graphic, or chatbot requests. For larger initial projects, we'll keep you updated daily on your dedicated roadmap."
+    };
+
+    function appendMessage(sender, text, isAI = false) {
+      const chatMessages = document.getElementById('chat-messages');
+      const messageDiv = document.createElement('div');
+      messageDiv.className = sender === 'user' 
+        ? 'flex gap-2 items-start max-w-[85%] self-end justify-end ml-auto' 
+        : 'flex gap-2 items-start max-w-[85%]';
+
+      const tag = isAI 
+        ? '<span class="p-1.5 bg-electric text-white rounded-lg text-xs font-bold leading-none shrink-0">AI</span>' 
+        : '<span class="p-1.5 bg-slate-600 text-white rounded-lg text-xs font-bold leading-none shrink-0">You</span>';
+
+      const bgClass = sender === 'user' 
+        ? 'bg-electric text-white rounded-lg p-3' 
+        : 'bg-white/10 text-slate-200 rounded-lg p-3';
+
+      messageDiv.innerHTML = sender === 'user'
+        ? `<div class="${bgClass}">${text}</div>${tag}`
+        : `${tag}<div class="${bgClass}">${text}</div>`;
+
+      chatMessages.appendChild(messageDiv);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function askChatbot(text) {
+      // Append user message
+      appendMessage('user', text);
+
+      // Simple keywords mapping
+      const cleanText = text.toLowerCase().trim();
+      let reply = "I'm a simulated assistant trained specifically on NeuralEdge's offerings. Ask me about our flat-rate £1,000/mo retainer, our £500 setup, or how to get started!";
+      
+      for (const [key, val] of Object.entries(chatResponses)) {
+        if (cleanText.includes(key)) {
+          reply = val;
+          break;
+        }
+      }
+
+      // Append typing loader
+      const chatMessages = document.getElementById('chat-messages');
+      const loaderDiv = document.createElement('div');
+      loaderDiv.id = 'typing-loader';
+      loaderDiv.className = 'flex gap-2 items-center text-xs text-slate-400 py-2';
+      loaderDiv.innerHTML = '<span class="w-1.5 h-1.5 bg-slate-400 rounded-full animate-bounce"></span><span class="w-1.5 h-1.5 bg-slate-400 rounded-full animate-bounce [animation-delay:0.2s]"></span><span class="w-1.5 h-1.5 bg-slate-400 rounded-full animate-bounce [animation-delay:0.4s]"></span><span class="ml-1">NeuralBot is typing...</span>';
+      chatMessages.appendChild(loaderDiv);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+
+      // Simulate network delay
+      setTimeout(() => {
+        document.getElementById('typing-loader').remove();
+        appendMessage('ai', reply, true);
+      }, 600);
+    }
+
+    function handleChatSubmit(e) {
+      e.preventDefault();
+      const input = document.getElementById('chat-input');
+      const text = input.value.trim();
+      if (!text) return;
+      
+      input.value = '';
+      askChatbot(text);
+    }
+
+    function resetChat() {
+      const chatMessages = document.getElementById('chat-messages');
+      chatMessages.innerHTML = `
+        <div class="flex gap-2 items-start max-w-[85%]">
+          <span class="p-1.5 bg-electric text-white rounded-lg text-xs font-bold leading-none shrink-0">AI</span>
+          <div class="bg-white/10 text-slate-200 rounded-lg p-3">
+            Hello! I'm NeuralBot 🤖. I'm trained specifically on how NeuralEdge AI operates. How can I help you today?
+          </div>
+        </div>
+      `;
+    }
+
+    // 3. Lead Contact Form Submit Handler (Fetch to Node Express API)
+    async function handleContactSubmit(e) {
+      e.preventDefault();
+      
+      const submitBtn = document.getElementById('submit-btn');
+      const successDiv = document.getElementById('contact-success');
+      const errorDiv = document.getElementById('contact-error');
+      const form = document.getElementById('contact-form');
+
+      // Clear states
+      successDiv.classList.add('hidden');
+      errorDiv.classList.add('hidden');
+
+      // Collect values
+      const formData = {
+        name: document.getElementById('name').value,
+        business_name: document.getElementById('business_name').value,
+        business_type: document.getElementById('business_type').value,
+        email: document.getElementById('email').value,
+        phone: document.getElementById('phone').value,
+        challenge: document.getElementById('challenge').value
+      };
+
+      // Set Loading visual state
+      const originalBtnText = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span>Submitting Request...</span>';
+
+      try {
+        const response = await fetch('/api/contact', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(formData)
+        });
+
+        const result = await response.json();
+
+        if (response.ok && result.success) {
+          // Success state
+          form.classList.add('hidden');
+          successDiv.classList.remove('hidden');
+          form.reset();
+        } else {
+          // Handle specific validation/api error
+          errorDiv.textContent = result.error || 'An error occurred. Please double-check your inputs or contact us directly.';
+          errorDiv.classList.remove('hidden');
+        }
+      } catch (err) {
+        console.error('Submit contact error:', err);
+        errorDiv.textContent = 'Failed to connect to the server. Please check your internet connection and try again.';
+        errorDiv.classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnText;
+      }
+    }
+  </script>
+</body>
+</html>

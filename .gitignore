@@ -1,0 +1,6 @@
+node_modules/
+leads.db
+leads.db-journal
+.env
+server.log
+.DS_Store
